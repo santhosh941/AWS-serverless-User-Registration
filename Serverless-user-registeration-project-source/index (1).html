@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Admission Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form id="registrationForm">
+        <h2>School Admission Form</h2>
+        
+        <div class="form-row">
+            <input type="text" id="first_name" name="first_name" placeholder="First Name" required>
+            <input type="text" id="last_name" name="last_name" placeholder="Last Name" required>
+        </div>
+
+        <label for="class_apply">Class you want to apply for</label>
+        <input type="text" id="class_apply" name="class_apply" placeholder="For example: Class 2015-2016." required>
+
+        <label for="dob">Student's Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <div class="form-row">
+            <input type="text" id="parent_first_name" name="parent_first_name" placeholder="Parent First Name" required>
+            <input type="text" id="parent_last_name" name="parent_last_name" placeholder="Parent Last Name" required>
+        </div>
+
+        <label for="address">Current Address</label>
+        <input type="text" id="address" name="address" placeholder="Street Address" required>
+        <input type="text" id="address2" name="address2" placeholder="Street Address Line 2">
+
+        <div class="form-row">
+            <input type="text" id="city" name="city" placeholder="City" required>
+            <input type="text" id="region" name="region" placeholder="Region" required>
+        </div>
+
+        <div class="form-row">
+            <input type="text" id="postal_code" name="postal_code" placeholder="Postal / Zip Code" required>
+            <input type="text" id="country" name="country" placeholder="Country" required>
+        </div>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="### ### ####" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your admission confirmation will be sent via email." required>
+
+        <label for="signature">Electronic signature</label>
+        <input type="text" id="signature" name="signature" placeholder="Sign here" required>
+
+        <button type="submit">Send Application</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
